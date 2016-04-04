@@ -1,3 +1,3 @@
 *** CEC4J开发思路
-拟采用java io开发,消息采用xml方式(仿照jxta)
-java nio比较复查而且对xml的支持不是很好
+拟采用java nio开发,消息采用xml方式(仿照jxta)
+对nio的buffer的理解不是很好
