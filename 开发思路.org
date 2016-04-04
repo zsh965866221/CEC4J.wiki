@@ -1,0 +1,2 @@
+*** CEC4J开发思路
+拟采用java nio开发,消息采用xml方式(仿照jxta)
